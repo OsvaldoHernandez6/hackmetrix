@@ -1,0 +1,1264 @@
+{
+ "meta": {
+  "title": "Radar Competitivo · Hackmetrix",
+  "client": "Hackmetrix",
+  "demo": false,
+  "category": "ciberseguridad y cumplimiento",
+  "market": "Chile",
+  "extractionDate": "diciembre de 2026",
+  "railTag": "HACKMETRIX · DIC 2026",
+  "thesis": "Hackmetrix lidera en LinkedIn, pero lleva dos meses sin publicar ahí",
+  "sub": "Benchmark de LinkedIn, Instagram y anuncios de 4 marcas, con un diagnóstico puntuado y las oportunidades que nadie está tomando en Chile.",
+  "panoramaDesc": "Una plataforma regional, una local, un especialista técnico y Hackmetrix, comparados con las mismas métricas.",
+  "heatCap": "Qué temas comunica cada marca en sitios, redes y anuncios. Certificación, ethical hacking e IA los usan todas; investigación propia tiene una sola dueña. Las leyes chilenas aún no tienen una voz con escala.",
+  "scatterCap": "Horizontal, tamaño de comunidad; vertical, cuánto responde. Hackmetrix lidera en ambos ejes, pero su círculo está punteado: cero publicaciones en 30 días.",
+  "dotsCap": "Cada punto es una de las últimas 12 publicaciones propias. En Hackmetrix, los puntos más altos son personas y convocatorias, no certificaciones.",
+  "waffleCap": "Las últimas 12 publicaciones por formato. Hackmetrix y Calut no usaron video, carrusel ni encuestas.",
+  "adsDesc": "Biblioteca de anuncios de LinkedIn y de Meta. Las fichas de LinkedIn no muestran fechas ni inversión; Google Ads no fue revisado.",
+  "divergeCap": "Diferencia contra el promedio de sus tres competidores. Gana en lo que construyó (alcance y respuesta) y pierde en lo que dejó de hacer (publicar).",
+  "dxDesc": "Puntaje sobre 100 con una rúbrica de 8 dimensiones ponderadas. Los puntos son criterio propio a partir de los datos del Radar.",
+  "searchHint": "“incidente”, “Calut” o “partners”",
+  "method": "Corte: 28 de diciembre de 2026. LinkedIn se leyó ordenado por recientes; interacciones = reacciones + comentarios + compartidos de las últimas 12 publicaciones propias, sin compartidos. LinkedIn redondea los seguidores y muestra fechas relativas. En Instagram no se veían likes sin iniciar sesión. Los sitios se leyeron con extracción automática: que algo no aparezca no prueba que no exista. Meta se revisó por palabra clave para Hackmetrix y Delta Protect; para Calut y Strike se usó el dato entregado."
+ },
+ "brands": [
+  {
+   "id": "hackmetrix",
+   "name": "Hackmetrix",
+   "handle": "hackmetrix.com/cl",
+   "url": "https://www.linkedin.com/company/hackmetrix/",
+   "logo": "data:image/svg+xml;base64,PHN2ZyBlbmFibGUtYmFja2dyb3VuZD0ibmV3IDAgMCAxMjAgMjMuNyIgaGVpZ2h0PSIyMy43IiB2aWV3Qm94PSIwIDAgMTIwIDIzLjciIHdpZHRoPSIxMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgZmlsbD0iIzBCMEIwQyI+PHBhdGggZD0ibTQyLjYgMTUuM2MtLjkgMC0xLjQtLjUtMS40LTEuMiAwLS45IDEtMS4zIDEuNy0xLjNoMnYuM2MwIDEuMy0uOSAyLjItMi4zIDIuMnptLjYtNy45Yy0yLjMgMC0zLjQgMS4zLTMuOSAyLjNsMS42LjljLjItLjQuNS0uOC45LTEuMXMuOS0uNCAxLjQtLjRjMS4yIDAgMS44LjcgMS44IDEuNCAwIC4zLS4xLjgtLjguOGgtMS4yYy0uOSAwLTEuNy4yLTIuNS42LS40LjItLjcuNS0xIC45LS4yLjQtLjMuOC0uMyAxLjN2LjFjMCAuNC4xLjcuMiAxLjEuMi4zLjQuNi43LjkuNi41IDEuNC44IDIuMi44LjYgMCAxLjktLjEgMi43LTEuNHYxLjJoMnYtNS44YzAtLjYtLjEtMS4xLS4zLTEuNi0uNi0xLjMtMS44LTItMy41LTJ6Ij48L3BhdGg+PHBhdGggZD0ibTU1LjQgMTMuNGMtLjMuNy0uOCAxLjctMi4zIDEuN3MtMi43LTEuMi0yLjctMi45YzAtMS42IDEuMS0yLjggMi43LTIuOCAxLjUgMCAyLjEgMSAyLjMgMS43bDEuOC0uOGMtLjMtLjgtLjgtMS41LTEuNS0yLS44LS42LTEuNy0uOS0yLjctLjktLjkgMC0xLjkuMy0yLjYuOC0uOC41LTEuNCAxLjMtMS44IDIuMS0uNC45LS41IDEuOC0uMyAyLjdzLjYgMS44IDEuMyAyLjRjLjkuOSAyLjEgMS40IDMuNCAxLjQgMi40IDAgMy43LTEuNCA0LjItMi44eiI+PC9wYXRoPjxwYXRoIGQ9Im03OSA3LjRjLTEuMyAwLTIuMi40LTMuMSAxLjUtLjUtMS0xLjUtMS41LTIuOC0xLjUtLjUgMC0xIC4xLTEuNS40LS41LjItLjkuNi0xLjIgMXYtMS4yaC0ydjkuMWgydi01LjFjMC0xLjQuOC0yLjMgMS45LTIuMyAxLjcgMCAxLjkgMS40IDEuOSAyLjN2NS4xaDJ2LTUuMWMwLTEuNC44LTIuMyAyLTIuMyAxLjYgMCAxLjkgMS4yIDEuOSAyLjJ2NS4yaDJ2LTUuN2MwLS45LS4yLTEuOS0uOC0yLjYtLjMtLjQtLjctLjYtMS4xLS44LS4zLS4xLS43LS4yLTEuMi0uMnoiPjwvcGF0aD48cGF0aCBkPSJtODUuNyAxMS4yYy4xLS42LjMtMS4xLjgtMS41LjQtLjQgMS0uNiAxLjYtLjYgMS4zIDAgMi4yLjggMi4zIDJoLTQuN3ptMi40LTMuOGMtMi41IDAtNC41IDIuMS00LjUgNC43IDAgMS4zLjUgMi41IDEuNCAzLjQuNC40IDEgLjggMS41IDEgLjYuMiAxLjIuMyAxLjguMy44IDAgMS41LS4yIDIuMi0uNnMxLjItMSAxLjYtMS42bC0xLjQtMWMtLjIuNC0uNS44LTEgMS4xLS40LjMtLjkuNC0xLjQuMy0xLjIgMC0yLjUtLjktMi42LTIuM2g2LjdjMC0uMiAwLS40IDAtLjYgMC0xLjItLjQtMi40LTEuMS0zLjQtLjQtLjQtLjktLjgtMS41LTEtLjUtLjItMS4xLS4zLTEuNy0uM3oiPjwvcGF0aD48cGF0aCBkPSJtOTYuOCA0LjhoLTIuMXYyLjFjMCAuMi0uMS40LS4yLjVzLS4zLjItLjUuMmgtMXYxLjloMS43djQuM2MwIC40IDAgLjguMiAxLjIuMS40LjQuOC43IDEuMS42LjUgMS41LjggMi4zLjguNCAwIC43LS4xIDEuMS0uMnYtMS44Yy0uMiAwLS40LjEtLjYuMS0xLjEgMC0xLjYtLjUtMS42LTEuNXYtNGgyLjJ2LTEuOWgtMi4yeiI+PC9wYXRoPjxwYXRoIGQ9Im0xMDUuMyA3LjVjLS41IDAtMSAuMS0xLjUuNHMtLjguNi0xIDEuMXYtMS40aC0ydjkuMWgyLjF2LTQuNmMwLTEuNi44LTIuNSAyLjQtMi41LjIgMCAuNCAwIC42LjF2LTIuMWMtLjIgMC0uNC0uMS0uNi0uMXoiPjwvcGF0aD48cGF0aCBkPSJtMTA4LjMgMy4zYy0uMyAwLS41LjEtLjguMi0uMi4xLS40LjQtLjUuNnMtLjEuNS0uMS44Yy4xLjMuMi41LjQuN3MuNC4zLjcuNC41IDAgLjgtLjFjLjItLjEuNS0uMy42LS41cy4yLS41LjItLjhjMC0uNC0uMS0uNy0uNC0xLS4yLS4xLS41LS4zLS45LS4zeiI+PC9wYXRoPjxwYXRoIGQ9Im0xMDcuMyA3LjZoMi4xdjkuMmgtMi4xeiI+PC9wYXRoPjxwYXRoIGQ9Im0xMTYuNSAxMi4xIDMuNC00LjVoLTIuM2wtMi4yIDMtMi4yLTNoLTIuNGwzLjQgNC41LTMuNSA0LjdoMi4zbDIuMy0zLjIgMi4zIDMuMmgyLjR6Ij48L3BhdGg+PHBhdGggZD0ibTY3IDcuNmguMS0yLjhsLTMuNiAzLjZ2LThoLTJ2MTMuNmgydi00LjVoLjFsMy44IDQuNWgyLjdsLTQuNC01eiI+PC9wYXRoPjxwYXRoIGQ9Im0zNC4zIDcuNGMtLjUgMC0xIC4xLTEuNS4zcy0uOS42LTEuMiAxdi01LjVoLTIuMXYxMy42aDIuMXYtNS4xYzAtMS40LjgtMi4zIDIuMS0yLjNzMiAuOCAyIDIuM3Y1LjFoMi4xdi01LjZjMC0uOS0uMy0xLjktLjgtMi42LS4zLS40LS43LS42LTEuMi0uOC0uNS0uMy0xLS40LTEuNS0uNHoiPjwvcGF0aD48cGF0aCBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Im0xMS45IDE0LjdjLS40IDAtLjgtLjEtMS4yLS4zcy0uNy0uNC0xLS44Yy0uMy0uMy0uNS0uNy0uNi0xLjFzLS4xLS44IDAtMS4zYy4xLjEuMi4xLjQuMmguNGMuMSAwIC4yLS4xLjQtLjJsLjMtLjNjLjEtLjEuMS0uMi4xLS40IDAtLjEgMC0uMyAwLS40cy0uMS0uMi0uMi0uMy0uMi0uMi0uMy0uMmMuMy0uNCAxLS42IDEuNy0uNi44IDAgMS41LjMgMiAuOHMuOCAxLjMuOCAyLS4zIDEuNS0uOCAyYy0uNS42LTEuMi45LTIgLjl6bTAtOGMtMSAwLTIgLjMtMi44LjktLjkuNS0xLjUgMS4zLTEuOSAyLjMtLjQuOS0uNSAyLS4zIDNzLjcgMS45IDEuNCAyLjYgMS42IDEuMiAyLjYgMS40IDIgLjEgMy0uM2MuOS0uNCAxLjctMSAyLjMtMS45LjYtLjguOS0xLjguOS0yLjggMC0uNy0uMS0xLjMtLjQtMi0uMy0uNi0uNi0xLjItMS4xLTEuN3MtMS0uOS0xLjctMS4xYy0uNi0uMy0xLjMtLjQtMi0uNHoiIGZpbGwtcnVsZT0iZXZlbm9kZCI+PC9wYXRoPjxwYXRoIGQ9Im0yMy43IDExLjVjLS4xLTMtMS4zLTUuOS0zLjUtOC0yLjEtMi4xLTUtMy40LTgtMy41djIuMmMyLjUuMSA0LjggMS4xIDYuNSAyLjhzMi43IDQgMi44IDYuNGgyLjJ6Ij48L3BhdGg+PHBhdGggY2xpcC1ydWxlPSJldmVub2RkIiBkPSJtMTguNiAxOC41Yy0xLjEuOS0zLjggMi45LTYuOCAyLjktMi41IDAtNC45LTEtNi43LTIuOHMtMi44LTQuMi0yLjktNi43YzAtMi41LjktNC45IDIuNi02LjggMS43LTEuOCA0LjEtMi45IDYuNi0zdi0yLjFjLTEuOC4xLTMuNy42LTUuNCAxLjUtMS43IDEtMy4xIDIuMy00LjIgNC0xIDEuNy0xLjYgMy41LTEuOCA1LjUtLjEgMS45LjIgMy45IDEgNS43czIgMy4zIDMuNSA0LjUgMy4zIDIgNS4zIDIuM2MxLjkuMyAzLjkuMiA1LjctLjRzMy41LTEuNyA0LjktMy4xeiIgZmlsbC1ydWxlPSJldmVub2RkIj48L3BhdGg+PHBhdGggZD0ibTIwLjkgMTkuNWMxLjgtMiAyLjgtNC42IDIuOC03LjNoLTIuMmMtLjEgMi4yLS45IDQuMi0yLjMgNS45eiI+PC9wYXRoPjwvZz48L3N2Zz4=",
+   "followers": 24000,
+   "posts30": 0,
+   "last": "hace 2 meses",
+   "size": "51–200",
+   "footprint": "Ciudad de México, Santiago y Buenos Aires",
+   "grid": [
+    {
+     "date": "2 meses",
+     "type": "Publicación",
+     "r": 23,
+     "c": 0,
+     "s": 7,
+     "topic": "Actualización del incidente de seguridad"
+    },
+    {
+     "date": "2 meses",
+     "type": "Publicación",
+     "r": 21,
+     "c": 0,
+     "s": 2,
+     "topic": "SHIFT WFM logra ISO 27001"
+    },
+    {
+     "date": "3 meses",
+     "type": "Publicación",
+     "r": 8,
+     "c": 0,
+     "s": 3,
+     "topic": "Kobra logra ISO 27001"
+    },
+    {
+     "date": "3 meses",
+     "type": "Publicación",
+     "r": 21,
+     "c": 1,
+     "s": 3,
+     "topic": "Fintree logra ISO 27001"
+    },
+    {
+     "date": "4 meses",
+     "type": "Publicación",
+     "r": 16,
+     "c": 3,
+     "s": 4,
+     "topic": "Push HR logra ISO 27001"
+    },
+    {
+     "date": "4 meses",
+     "type": "Publicación",
+     "r": 77,
+     "c": 8,
+     "s": 3,
+     "topic": "Bienvenida al nuevo líder de Offensive Security"
+    },
+    {
+     "date": "4 meses",
+     "type": "Publicación",
+     "r": 34,
+     "c": 6,
+     "s": 8,
+     "topic": "Eniax logra ISO 27001"
+    },
+    {
+     "date": "4 meses",
+     "type": "Publicación",
+     "r": 23,
+     "c": 0,
+     "s": 2,
+     "topic": "Chattigo se recertifica en ISO 27001"
+    },
+    {
+     "date": "6 meses",
+     "type": "Publicación",
+     "r": 18,
+     "c": 0,
+     "s": 1,
+     "topic": "Cliente certificado: Definity"
+    },
+    {
+     "date": "6 meses",
+     "type": "Publicación",
+     "r": 18,
+     "c": 0,
+     "s": 4,
+     "topic": "Cliente certificado de riesgo financiero"
+    },
+    {
+     "date": "6 meses",
+     "type": "Publicación",
+     "r": 56,
+     "c": 1,
+     "s": 9,
+     "topic": "Convocatoria a partners en México"
+    },
+    {
+     "date": "6 meses",
+     "type": "Publicación",
+     "r": 9,
+     "c": 0,
+     "s": 0,
+     "topic": "Cliente certificado: Verificado.ai"
+    }
+   ],
+   "medianInteractions": 24.0,
+   "avgInteractions": 32.4,
+   "pos": {
+    "promise": "Certificarse hasta 10 veces más rápido",
+    "offer": "Plataforma de cumplimiento con IA + ethical hacking",
+    "audience": "Startups, fintech y empresas medianas",
+    "tone": "Celebratorio, cercano",
+    "price": "US$10.000 de plataforma + US$8.000 por norma al año, en AWS"
+   },
+   "ig": {
+    "followers": 197,
+    "posts30": 0,
+    "last": "28 nov 2024",
+    "url": "https://www.instagram.com/hackmetrix/",
+    "note": "Quedó detenido en memes y videos de su academia de hackers. No habla de cumplimiento."
+   },
+   "ads": {
+    "count": 1,
+    "country": "México",
+    "themes": [
+     "Programa de partners",
+     "ISO 27001",
+     "PCI DSS",
+     "SOC 2",
+     "Pentesting"
+    ],
+    "spec": "FMT → imagen única<br>CTA → escribir a un correo",
+    "summary": "Busca al menos 5 partners de cloud, ciberseguridad o consultoría en México, con comisiones de hasta 35%. No vende a clientes finales.",
+    "alert": "Cierra con un correo y sin formulario: cuesta medir cuántos interesados genera.",
+    "library": "https://www.linkedin.com/ad-library/detail/1457479514"
+   },
+   "chile": 2,
+   "isClient": true
+  },
+  {
+   "id": "delta",
+   "name": "Delta Protect",
+   "handle": "deltaprotect.com",
+   "url": "https://www.linkedin.com/company/delta-protect/",
+   "logo": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTA1IiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTA1IDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNDMuOTYzNCAzNS45NDU0TDI0LjUxNjUgMi4xMTU4M0MyNC4zNDcxIDEuODIxMDggMjQuMTAzNCAxLjU3NjMyIDIzLjgwOTkgMS40MDYxNEMyMy41MTY0IDEuMjM1OTcgMjMuMTgzNiAxLjE0NjM3IDIyLjg0NDcgMS4xNDYzNkMyMi41MDU4IDEuMTQ2MzUgMjIuMTcyOSAxLjIzNTkzIDIxLjg3OTUgMS40MDYxQzIxLjU4NiAxLjU3NjI2IDIxLjM0MjMgMS44MjEwMSAyMS4xNzI5IDIuMTE1NzVMMS43MjU5MSAzNS45NDU0QzEuNTU2NDggMzYuMjQwMSAxLjQ2NzI4IDM2LjU3NDUgMS40NjcyOSAzNi45MTQ5QzEuNDY3MjkgMzcuMjU1MiAxLjU1NjQ5IDM3LjU4OTYgMS43MjU5MyAzNy44ODQzQzEuODk1MzcgMzguMTc5MSAyLjEzOTA3IDM4LjQyMzkgMi40MzI1NSAzOC41OTQxQzIuNzI2MDIgMzguNzY0MiAzLjA1ODkzIDM4Ljg1MzggMy4zOTc4MSAzOC44NTM5SDQyLjI5MTVDNDIuNjMwNCAzOC44NTM5IDQyLjk2MzQgMzguNzY0MyA0My4yNTY4IDM4LjU5NDFDNDMuNTUwMyAzOC40MjM5IDQzLjc5NDEgMzguMTc5MSA0My45NjM1IDM3Ljg4NDRDNDQuMTMyOSAzNy41ODk2IDQ0LjIyMjEgMzcuMjU1MiA0NC4yMjIxIDM2LjkxNDlDNDQuMjIyMSAzNi41NzQ1IDQ0LjEzMjkgMzYuMjQwMSA0My45NjM0IDM1Ljk0NTRWMzUuOTQ1NFpNNDIuNjU3NiAzNy4xMjcyQzQyLjYyMTIgMzcuMTkyNCA0Mi41NjggMzcuMjQ2NSA0Mi41MDM2IDM3LjI4MzhDNDIuNDM5MiAzNy4zMjExIDQyLjM2NTkgMzcuMzQwMyA0Mi4yOTE1IDM3LjMzOTNIMy4zOTc4MUMzLjMyMzY0IDM3LjMzOTMgMy4yNTA3OCAzNy4zMTk3IDMuMTg2NTUgMzcuMjgyNUMzLjEyMjMxIDM3LjI0NTMgMy4wNjg5NyAzNy4xOTE3IDMuMDMxODcgMzcuMTI3MkMyLjk5NDc3IDM3LjA2MjcgMi45NzUyMyAzNi45ODk1IDIuOTc1MiAzNi45MTVDMi45NzUxOCAzNi44NDA1IDIuOTk0NjcgMzYuNzY3MyAzLjAzMTczIDM2LjcwMjhMMjIuNDc4NyAyLjg3MzI1QzIyLjUxNTggMi44MDg3MiAyMi41NjkxIDIuNzU1MTIgMjIuNjMzNCAyLjcxNzg2QzIyLjY5NzYgMi42ODA2IDIyLjc3MDUgMi42NjA5OCAyMi44NDQ3IDIuNjYwOThDMjIuOTE4OSAyLjY2MDk4IDIyLjk5MTggMi42ODA2IDIzLjA1NiAyLjcxNzg2QzIzLjEyMDIgMi43NTUxMiAyMy4xNzM2IDIuODA4NzIgMjMuMjEwNyAyLjg3MzI1TDQyLjY1NzMgMzYuNzAyNUM0Mi42OTU0IDM2Ljc2NjcgNDIuNzE1NSAzNi44NDAxIDQyLjcxNTYgMzYuOTE0OEM0Mi43MTU2IDM2Ljk4OTYgNDIuNjk1NiAzNy4wNjI5IDQyLjY1NzUgMzcuMTI3Mkw0Mi42NTc2IDM3LjEyNzJaIiBmaWxsPSIjMEIwQjBDIi8+CjxwYXRoIGQ9Ik00Ni44NDI3IDYuODkxOTdDNDYuMzMzIDYuNDM4MjggNDUuNjQ0NyA2LjIwNzI4IDQ0Ljc5NzUgNi4yMDcyOEg0MS42MDg5VjE1LjE0MTZINDQuNzk3NUM0NS42NDQ3IDE1LjE0MTYgNDYuMzMzIDE0LjkxMDYgNDYuODQyNyAxNC40NTUyQzQ3LjM1ODkgMTMuOTk0OSA0Ny42MjA0IDEzLjM2NSA0Ny42MjA0IDEyLjU4NFY4Ljc2MzI3QzQ3LjYyMDQgNy45ODM4MyA0Ny4zNTg5IDcuMzUzOTkgNDYuODQyNyA2Ljg5MTk3Wk00Ni4zNDYzIDEyLjQ3NTlDNDYuMzQ2MyAxMi45NDEzIDQ2LjIxMzkgMTMuMjk4NiA0NS45NDI1IDEzLjU2OTVDNDUuNjY5NSAxMy44Mzg3IDQ1LjMwNzEgMTMuOTcxNiA0NC44MzM5IDEzLjk3MTZINDIuODgzVjcuMzc3MjVINDQuODMzOUM0NS4zMTM3IDcuMzc3MjUgNDUuNjc3OCA3LjUwODU0IDQ1Ljk0NzUgNy43Nzc3NkM0Ni4yMTU1IDguMDQ4NjUgNDYuMzQ2MyA4LjQxMDk0IDQ2LjM0NjMgOC44ODQ1OEw0Ni4zNDYzIDEyLjQ3NTlaIiBmaWxsPSIjMEIwQjBDIi8+CjxwYXRoIGQ9Ik02My4wNTAyIDEzLjk3MDVDNjEuNTY3OSAxMy45NzA3IDYwLjA4NTYgMTMuOTcwOSA1OC42MDMzIDEzLjk3MTFDNTguNjAzMiAxMS4zODMzIDU4LjYwMzEgOC43OTUzOSA1OC42MDMgNi4yMDc1Mkg1Ny4zMjkzVjE1LjE0MTFDNTkuMjM2MyAxNS4xNDEgNjEuMTQzMyAxNS4xNDA4IDYzLjA1MDIgMTUuMTQwN0w2My4wNTAyIDEzLjk3MDVaIiBmaWxsPSIjMEIwQjBDIi8+CjxwYXRoIGQ9Ik02OS4zMDU0IDYuMjA2NDJINjMuMDM4MVY3LjM4OTEySDY1LjQ4NzNDNjUuNDg3MyA5Ljk3MzA3IDY1LjQ4NzMgMTIuNTU3IDY1LjQ4NzMgMTUuMTQxSDY2Ljc2MTJMNjYuNzYxMyA3LjM4OTEySDY5LjMwNTRMNjkuMzA1NCA2LjIwNjQyWiIgZmlsbD0iIzBCMEIwQyIvPgo8cGF0aCBkPSJNNzMuNTk1OCA2Ljk0MDI1TDczLjU5NDEgNi45MzM2QzczLjUxNDcgNi42OTA5NiA3My40MzUzIDYuNDQ4MzIgNzMuMzU1OCA2LjIwNTY5SDcyLjAyODhDNzEuMDYxMyA5LjE4NDM1IDcwLjA5MzkgMTIuMTYzIDY5LjEyNjUgMTUuMTQxN0g3MC40NjM0QzcwLjY0MDUgMTQuNTg1NSA3MC44MTc2IDE0LjAyOTMgNzAuOTk0NiAxMy40NzMySDc0LjM5MzNDNzQuNTc1NCAxNC4wMjkzIDc0Ljc1NzQgMTQuNTg1NSA3NC45Mzk0IDE1LjE0MTdINzYuMjc2NEM3NS4zODI4IDEyLjQwNzkgNzQuNDg5MyA5LjY3NDA2IDczLjU5NTggNi45NDAyNVpNNzEuMzUyIDEyLjM1M0w3Mi42OTQgOC4wODE5N0w3NC4wNDU5IDEyLjM1M0g3MS4zNTJaIiBmaWxsPSIjMEIwQjBDIi8+CjxwYXRoIGQ9Ik00OS41Mjc4IDYuMjA3MDNWMTUuMTQwNkM1MS40OTU0IDE1LjE0MDQgNTMuNDYyOSAxNS4xNDAxIDU1LjQzMDQgMTUuMTM5OVYxMy45NzE2SDUwLjgwMjNWMTEuMjM0NUg1NC4wOTY4VjEwLjA2NDVINTAuODAyM1Y3LjM3NzIxSDU1LjQzMDRWNi4yMDcyM0M1My40NjI5IDYuMjA3MTYgNTEuNDk1NCA2LjIwNzEgNDkuNTI3OCA2LjIwNzAzWiIgZmlsbD0iIzBCMEIwQyIvPgo8cGF0aCBkPSJNOTEuNTExMiAyNi4xNzgzQzkxLjUxNjIgMjYuMTQwMSA5MS41MjEzIDI2LjA5NjkgOTEuNTI0NiAyNi4wNDg3QzkxLjUyMTMgMjYuMDg1MyA5MS41MTc5IDI2LjEyODUgOTEuNTExMiAyNi4xNzgzWiIgZmlsbD0iIzBCMEIwQyIvPgo8cGF0aCBkPSJNNTQuNDE5MyAyMC40MTA5VjIwLjQxMDhDNTMuOTc5MSAxOS45NyA1My4zOTI0IDE5Ljc1MDggNTIuNjg1IDE5Ljc1MjVMNDkuMzUyNSAxOS43Njc2QzQ5LjM1NjUgMjIuNjgyNCA0OS4zNjA0IDI1LjU5NzEgNDkuMzY0NCAyOC41MTE5SDUwLjE5OThDNTAuMjA2IDI3LjIwNDYgNTAuMjEyMSAyNS44OTczIDUwLjIxODMgMjQuNTlMNTIuNjg3NSAyNC41NzYyQzUzLjQwNjMgMjQuNTcyMSA1My45OTMyIDI0LjM0NjMgNTQuNDMxOSAyMy45MDQ4QzU0Ljg3MSAyMy40NjI5IDU1LjA5MTcgMjIuODc2OCA1NS4wODc4IDIyLjE2MjhDNTUuMDgzOSAyMS40NDE5IDU0Ljg1OSAyMC44NTI0IDU0LjQxOTMgMjAuNDEwOVpNNTMuODE1NSAyMy4zNzIxTDUzLjgxNTMgMjMuMzcyMkM1My41MjMgMjMuNjc3MSA1My4xNDQ4IDIzLjgyNjcgNTIuNjU5MyAyMy44Mjk0TDUwLjIxNDEgMjMuODQzMkw1MC4xOTU3IDIwLjU0OTlMNTIuNjQwOSAyMC41MzYxQzUzLjEyNDcgMjAuNTMyOCA1My41MDk5IDIwLjY4MjkgNTMuODAyIDIwLjk4MDNDNTQuMDk0NyAyMS4yNzg3IDU0LjI0NDUgMjEuNjgyMyA1NC4yNDcyIDIyLjE3OTlDNTQuMjUgMjIuNjY5OCA1NC4xMDQ3IDIzLjA3MSA1My44MTU1IDIzLjM3MjFWMjMuMzcyMVoiIGZpbGw9IiMwQjBCMEMiLz4KPHBhdGggZD0iTTcwLjAzMTUgMjIuNDQ2N0M3MC4wMjg0IDIxLjg4ODEgNjkuOTAzIDIxLjM4NyA2OS42NTkgMjAuOTU3NUM2OS40MTY1IDIwLjUyODYgNjkuMDU1OCAyMC4xNzkyIDY4LjYyMDMgMTkuOTUxMkM2OC4xNzg1IDE5LjcxNTUgNjcuNjY0NyAxOS42MDA0IDY3LjA5MzEgMTkuNjAwOEM2Ni41MjE2IDE5LjYwNDEgNjYuMDExMSAxOS43Mjc3IDY1LjU3NTggMTkuOTY4NEM2NS4xNDYyIDIwLjIwMTkgNjQuNzkzNSAyMC41NTU3IDY0LjU2MDUgMjAuOTg2OUM2NC4zMjU0IDIxLjQxOTIgNjQuMjA3OCAyMS45MjEzIDY0LjIxMSAyMi40Nzk1TDY0LjIyODggMjUuNjY3NkM2NC4yMzE4IDI2LjIyNTkgNjQuMzU1MSAyNi43MjY4IDY0LjU5NDkgMjcuMTU2M0M2NC44MzI3IDI3LjU4NDggNjUuMTg5MyAyNy45MzQ2IDY1LjYyMTUgMjguMTYzMkM2Ni4wNTM4IDI4LjM5NTkgNjYuNTU3OCAyOC41MTM4IDY3LjEyIDI4LjUxMzhDNjcuMTI3NSAyOC41MTM4IDY3LjEzNTEgMjguNTEzNyA2Ny4xNDI3IDI4LjUxMzdDNjcuNzE0NCAyOC41MTA1IDY4LjIyNyAyOC4zODY4IDY4LjY2NjEgMjguMTQ2MkM2OS4wOTkgMjcuOTEzNCA2OS40NTU4IDI3LjU1OTkgNjkuNjkzNCAyNy4xMjgyQzY5LjkzMjggMjYuNjk1OCA3MC4wNTI1IDI2LjE5MzQgNzAuMDQ5MyAyNS42MzQ5TDcwLjAzMTUgMjIuNDQ2N1pNNjkuMjA4OSAyNS42NjQxQzY5LjIxMjQgMjYuMjkwNiA2OS4wMjMzIDI2LjggNjguNjQ2OCAyNy4xNzgyVjI3LjE3ODNDNjguMjcwNSAyNy41NTcxIDY3Ljc2MzEgMjcuNzUxIDY3LjEzODcgMjcuNzU0NUM2Ny4xMzMxIDI3Ljc1NDYgNjcuMTI3NCAyNy43NTQ2IDY3LjEyMTkgMjcuNzU0NkM2Ni41MTM3IDI3Ljc1NDYgNjYuMDE2MSAyNy41NjY1IDY1LjY0MjkgMjcuMTk1NUM2NS4yNjYgMjYuODIxNiA2NS4wNzMxIDI2LjMxNDIgNjUuMDY5NSAyNS42ODc0TDY1LjA1MTQgMjIuNDYyNUM2NS4wNDgxIDIxLjg0MzQgNjUuMjM1NSAyMS4zMzU4IDY1LjYwODUgMjAuOTUzNkM2NS45ODA4IDIwLjU3MTMgNjYuNDgxNyAyMC4zNzU4IDY3LjA5NzMgMjAuMzcyM0M2Ny4xMDMgMjAuMzcyMiA2Ny4xMDg3IDIwLjM3MjIgNjcuMTE0MyAyMC4zNzIyQzY3LjczMDggMjAuMzcyMiA2OC4yMzQ1IDIwLjU2MjMgNjguNjExNiAyMC45MzcxQzY4Ljk5MjYgMjEuMzE1MSA2OS4xODc1IDIxLjgyMDQgNjkuMTkwOSAyMi40MzkyTDY5LjIwODkgMjUuNjY0MVoiIGZpbGw9IiMwQjBCMEMiLz4KPHBhdGggZD0iTTg0LjYyMjEgMjcuNjk0MkM4My4wMzQ3IDI3LjY5NDkgODEuNDQ3MyAyNy42OTU1IDc5Ljg1OTkgMjcuNjk2MkM3OS44NTQzIDI2LjYyNzMgNzkuODQ4OCAyNS41NTg0IDc5Ljg0MzIgMjQuNDg5NEM4MC45ODU0IDI0LjQ4MzYgODIuMTI3NiAyNC40Nzc3IDgzLjI2OTggMjQuNDcxOVYyMy43MDI0QzgyLjEyNjIgMjMuNzA3NiA4MC45ODI2IDIzLjcxMjggNzkuODM5IDIzLjcxOEw3OS44MjExIDIwLjUzNDRMODQuNTgwNCAyMC41MDgyQzg0LjU4MDMgMjAuMjQ4MSA4NC41ODAyIDE5Ljk4OCA4NC41ODAyIDE5LjcyNzlINzkuMDE5Qzc5LjAxODkgMjIuNjQ2NCA3OS4wMTg5IDI1LjU2NDkgNzkuMDE4OCAyOC40ODM0SDg0LjYyMjFWMjcuNjk0MloiIGZpbGw9IiMwQjBCMEMiLz4KPHBhdGggZD0iTTk5LjIyNjggMjAuNTEzMVYxOS43NDE1SDkzLjMyMDhWMjAuNTEzMUw5NS44MzQ2IDIwLjUxM1YyOC40ODM2SDk2LjY3NVYyMC41MTNMOTkuMjI2OCAyMC41MTMxWiIgZmlsbD0iIzBCMEIwQyIvPgo8cGF0aCBkPSJNNjIuNTUyNiAyOC4xMjc3TDYwLjcwOTMgMjQuMzczNUM2MS4yMzM4IDI0LjI2NzIgNjEuNjU5IDI0LjAxNDYgNjEuOTc1MSAyMy42MTlDNjIuMzA2IDIzLjIwNjkgNjIuNDcxNSAyMi42OTE3IDYyLjQ2ODIgMjIuMDg2OEM2Mi40NjMyIDIxLjM4MDQgNjIuMjQxNSAyMC44MDIxIDYxLjgwNDcgMjAuMzY1QzYxLjM2OTUgMTkuOTI4IDYwLjc5NTMgMTkuNzEzNiA2MC4wOTA0IDE5LjcxMTlDNTkgMTkuNzE2OSA1Ny45MDk1IDE5LjcyMjQgNTYuODE5MSAxOS43Mjg1VjI4LjUxMTZINTcuNzAyN1YyOC4yMzA4QzU3LjcwMjcgMjguMjI3NCA1Ny43MDQzIDI4LjIyNTggNTcuNzA0MyAyOC4yMjI1TDU3LjY4MjggMjQuNDUxNkw1OS44Nzg2IDI0LjQ0TDYxLjMxNDkgMjcuMzc2NkM2MS40NjM4IDI3LjY4MDcgNjEuNjExMSAyNy45ODMyIDYxLjc2IDI4LjI4NTZDNjEuNzk2NCAyOC4zNjA0IDYxLjgzMjggMjguNDM2OCA2MS44NzA4IDI4LjUxMTZINjIuNzQxMkM2Mi42NzgzIDI4LjM4MzcgNjIuNjE1NSAyOC4yNTU3IDYyLjU1MjYgMjguMTI3N1pNNTcuNjc3OSAyMy43MTcxTDU3LjY2MTMgMjAuNTA5Nkw2MC4wMzI1IDIwLjQ5NjNINjAuMDQ1N0M2MC41MTA3IDIwLjQ5NjMgNjAuODk0NiAyMC42NDA5IDYxLjE4NDIgMjAuOTI4NEM2MS40NzU0IDIxLjIxOTIgNjEuNjI0MyAyMS42MTMxIDYxLjYyNzYgMjIuMTAzNEM2MS42MjkzIDIyLjU3NyA2MS40ODUzIDIyLjk2NTkgNjEuMTk1NyAyMy4yNTg0QzYwLjkwMjkgMjMuNTU1OSA2MC41Mjg5IDIzLjcwMjEgNjAuMDUwNyAyMy43MDM4TDU3LjY3NzkgMjMuNzE3MVoiIGZpbGw9IiMwQjBCMEMiLz4KPHBhdGggZD0iTTc3LjIyNDcgMTkuNzA0SDcxLjMyMDZWMjAuNDc0Nkg3My43OTVWMjguNTExOUg3NC42MzU0VjIwLjQ3NDZINzcuMjI0N1YxOS43MDRaIiBmaWxsPSIjMEIwQjBDIi8+CjxwYXRoIGQ9Ik05Mi4wMjA3IDI2LjI0MzFDOTEuOTcyNyAyNi42MTcgOTEuODY2OCAyNi44ODQ1IDkxLjgzODYgMjYuOTQ5NEM5MS43OTU5IDI3LjA1MjcgOTEuNzQ2NyAyNy4xNTMxIDkxLjY5MTQgMjcuMjUwMkM5MS40NTQ4IDI3LjY1OSA5MS4xMTU2IDI3Ljk4MzEgOTAuNjgyIDI4LjIxMjRDOTAuMjUwMSAyOC40NDAxIDg5Ljc1MDQgMjguNTU2NCA4OS4xOTYxIDI4LjU1OTdIODkuMTcyOUM4OC42MTg2IDI4LjU1OTcgODguMTIyMiAyOC40NDg0IDg3LjY5NTMgMjguMjI5Qzg3LjI1ODUgMjguMDA0NyA4Ni45MTQzIDI3LjY4MDYgODYuNjcyNyAyNy4yNjUxQzg2LjQzMjggMjYuODUxMyA4Ni4zMTAzIDI2LjM3MSA4Ni4zMDcgMjUuODM1OUw4Ni4yODcyIDIyLjM2NzVDODYuMjgzOSAyMS44MzI0IDg2LjQwMyAyMS4zNTU0IDg2LjYzOCAyMC45NDY2Qzg2Ljg3NDYgMjAuNTM2MSA4Ny4yMTU0IDIwLjIxMzcgODcuNjQ5IDE5Ljk4NDRDODguMDc5MiAxOS43NTUgODguNTgzOSAxOS42Mzg3IDg5LjE0NjUgMTkuNjM1NEg4OS4xNjk2Qzg5LjcxNCAxOS42MzU0IDkwLjIwNzEgMTkuNzQ1MSA5MC42MzU3IDE5Ljk1OTRDOTAuOTMyNCAyMC4xMDQ5IDkxLjE5NjQgMjAuMzA5NiA5MS40MTE3IDIwLjU2MUM5MS44NTY4IDIxLjA3NzkgOTEuOTU3OCAyMS42NDQ2IDkxLjk5NzUgMjEuODg3MkM5Mi4wMzIxIDIyLjEwMiA5Mi4wNDM4IDIyLjMxOTggOTIuMDMyMiAyMi41MzdDOTEuNzU3NiAyMi41NDcgOTEuNDgxMiAyMi41NTg2IDkxLjIwNjYgMjIuNTY3QzkxLjIwNDkgMjIuNDQwNiA5MS4xOTk5IDIyLjMzMSA5MS4xOTE3IDIyLjIzMjlDOTEuMTg3NCAyMi4wODY1IDkxLjE2NjggMjEuOTQxIDkxLjEzMDQgMjEuNzk5MkM5MS4wNzc2IDIxLjU4NTIgOTAuOTg2OCAyMS4zODI1IDkwLjg2MjQgMjEuMjAwOUM5MC43OTI1IDIxLjEwMSA5MC43MTI3IDIxLjAwODYgOTAuNjI0MSAyMC45MjVDOTAuMjU4NCAyMC41ODEgODkuNzY4NiAyMC40MDY1IDg5LjE2OCAyMC40MDY1SDg5LjE0OThDODguNTM0MiAyMC40MDk4IDg4LjAzNjIgMjAuNTg5MyA4Ny42NzA1IDIwLjk0MTZDODcuMzA4MSAyMS4yOTIzIDg3LjEyNDQgMjEuNzYwOSA4Ny4xMjc3IDIyLjMzOTNMODcuMTQ3NiAyNS44Njc1Qzg3LjE1MDkgMjYuNDQ0MSA4Ny4zNDEyIDI2LjkxNDUgODcuNzExOSAyNy4yNjUxQzg4LjA4NDIgMjcuNjE1OCA4OC41ODg4IDI3Ljc5ODYgODkuMTkxMSAyNy43ODg2Qzg5LjgwMDEgMjcuNzg1MyA5MC4yOTMyIDI3LjYwNDEgOTAuNjU4OSAyNy4yNDg1QzkwLjc4NjkgMjcuMTI0MiA5MC44OTQ5IDI2Ljk4MDggOTAuOTc5MSAyNi44MjMzQzkxLjA2MDcgMjYuNjcxNSA5MS4xMTk1IDI2LjUwODUgOTEuMTUzNiAyNi4zMzk0QzkxLjE1ODYgMjYuMzE0NSA5MS4xNjM1IDI2LjI5MTMgOTEuMTY2OCAyNi4yNjhDOTEuMTcxOCAyNi4yNDE0IDkxLjE3NjggMjYuMjExNSA5MS4xODAxIDI2LjE3ODJDOTEuMTg2NyAyNi4xMjg0IDkxLjE5IDI2LjA4NTIgOTEuMTkzMyAyNi4wNDg2QzkxLjE5NDcgMjYuMDQzMiA5MS4xOTUyIDI2LjAzNzYgOTEuMTk1IDI2LjAzMkM5MS4yMDQ0IDI1Ljg4OTggOTEuMjA2MSAyNS43NDczIDkxLjE5OTkgMjUuNjA0OUM5MS40Nzc5IDI1LjYxMTUgOTEuNzU3NiAyNS42MTY1IDkyLjAzNTYgMjUuNjIzMkM5Mi4wNTE4IDI1LjgyOTggOTIuMDQ2OCAyNi4wMzc1IDkyLjAyMDcgMjYuMjQzMVYyNi4yNDMxWiIgZmlsbD0iIzBCMEIwQyIvPgo8cGF0aCBkPSJNMTAyLjQzOCAyMS42OTg4QzEwMi40MjMgMjEuNjYxMyAxMDIuNDA3IDIxLjYyMzggMTAyLjM5MiAyMS41ODY0TDEwMi4yOSAyMS4zNDA0QzEwMi40MzcgMjEuMjY1NyAxMDIuNTEzIDIxLjEzNzcgMTAyLjUxMyAyMC45NTY1QzEwMi41MTMgMjAuODI2OSAxMDIuNDcyIDIwLjcxODkgMTAyLjM4OSAyMC42MzQxQzEwMi4zMDggMjAuNTQ3NyAxMDIuMiAyMC41MDQ1IDEwMi4wNzEgMjAuNTA0NUwxMDEuNTQ2IDIwLjUwNVYyMS45NzA1SDEwMS44NjZDMTAxLjg2NiAyMS43Nzc3IDEwMS44NjUgMjEuNTg0OCAxMDEuODY0IDIxLjM5MkgxMDEuOTcyQzEwMS45NzUgMjEuMzkyIDEwMS45NzcgMjEuMzkyIDEwMS45NzkgMjEuMzk1M0wxMDIuMDUzIDIxLjU5NDdDMTAyLjEwMSAyMS43MTk5IDEwMi4xNDggMjEuODQ1MSAxMDIuMTk1IDIxLjk3MDNIMTAyLjU0OUMxMDIuNTEyIDIxLjg4MDQgMTAyLjQ3NSAyMS43ODk5IDEwMi40MzggMjEuNjk4OFpNMTAyLjE0OSAyMS4wNzc5QzEwMi4xMzQgMjEuMDkzMiAxMDIuMTE2IDIxLjEwNTEgMTAyLjA5NiAyMS4xMTI4QzEwMi4wNzYgMjEuMTIwNiAxMDIuMDU1IDIxLjEyMzkgMTAyLjAzMyAyMS4xMjI3TDEwMS44NjYgMjEuMTI2MUwxMDEuODY0IDIwLjc5N0gxMDIuMDMzQzEwMi4wODMgMjAuNzk3IDEwMi4xMjEgMjAuODEwMyAxMDIuMTQ5IDIwLjgzODZDMTAyLjE3NyAyMC44NjY4IDEwMi4xOTIgMjAuOTA4MyAxMDIuMTkyIDIwLjk2MzJDMTAyLjE5MyAyMS4wMDU2IDEwMi4xNzggMjEuMDQ2OCAxMDIuMTQ5IDIxLjA3NzlIMTAyLjE0OVoiIGZpbGw9IiMwQjBCMEMiLz4KPHBhdGggZD0iTTEwMy4zMjkgMjAuNDUzQzEwMy4xOTQgMjAuMjIgMTAzLjAwMSAyMC4wMjY4IDEwMi43NjggMTkuODkzQzEwMi41MyAxOS43NTc5IDEwMi4yNjEgMTkuNjg2OSAxMDEuOTg3IDE5LjY4NjlDMTAxLjcxMyAxOS42ODY5IDEwMS40NDQgMTkuNzU3OSAxMDEuMjA2IDE5Ljg5M0MxMDAuOTcyIDIwLjAyNzYgMTAwLjc3NyAyMC4yMjA1IDEwMC42NCAyMC40NTNDMTAwLjUwMSAyMC42ODY2IDEwMC40MjkgMjAuOTUzOSAxMDAuNDMxIDIxLjIyNThDMTAwLjQyOSAyMS41MDE0IDEwMC41IDIxLjc3MjcgMTAwLjYzNyAyMi4wMTE5QzEwMC43NzEgMjIuMjQ2NyAxMDAuOTY2IDIyLjQ0MTIgMTAxLjIwMSAyMi41NzUzQzEwMS40NCAyMi43MTIgMTAxLjcxMSAyMi43ODMxIDEwMS45ODcgMjIuNzgxM0MxMDIuMjYxIDIyLjc4MzUgMTAyLjUzIDIyLjcxMjQgMTAyLjc2OCAyMi41NzUzQzEwMy4wMDEgMjIuNDQwNiAxMDMuMTk1IDIyLjI0NjIgMTAzLjMyOSAyMi4wMTE5QzEwMy40NjYgMjEuNzczMSAxMDMuNTM4IDIxLjUwMTcgMTAzLjUzNiAyMS4yMjU4QzEwMy41MzcgMjAuOTU0MiAxMDMuNDY2IDIwLjY4NzIgMTAzLjMyOSAyMC40NTNaTTEwMy4wMTkgMjEuODMwN0MxMDIuOTE4IDIyLjAxMjYgMTAyLjc2OSAyMi4xNjM2IDEwMi41ODkgMjIuMjY3OEMxMDIuNDUzIDIyLjM0NzQgMTAyLjMwMyAyMi4zOTkzIDEwMi4xNDcgMjIuNDIwNEMxMDEuOTkxIDIyLjQ0MTYgMTAxLjgzMiAyMi40MzE1IDEwMS42OCAyMi4zOTA5QzEwMS41MjggMjIuMzUwMyAxMDEuMzg1IDIyLjI3OTkgMTAxLjI2IDIyLjE4MzhDMTAxLjEzNSAyMi4wODc3IDEwMS4wMyAyMS45Njc3IDEwMC45NTEgMjEuODMwN0MxMDAuODQ0IDIxLjY0NzQgMTAwLjc4OCAyMS40MzgzIDEwMC43OTEgMjEuMjI1OEMxMDAuNzg5IDIxLjAxNzUgMTAwLjg0NCAyMC44MTI4IDEwMC45NTEgMjAuNjM0MkMxMDEuMDU2IDIwLjQ1MjUgMTAxLjIwNyAyMC4zMDE3IDEwMS4zODggMjAuMTk2OEMxMDEuNTcgMjAuMDkxOSAxMDEuNzc1IDIwLjAzNjYgMTAxLjk4NSAyMC4wMzY1QzEwMi4xOTQgMjAuMDM2MyAxMDIuNCAyMC4wOTEyIDEwMi41ODEgMjAuMTk1OEMxMDIuNzYzIDIwLjMwMDQgMTAyLjkxNCAyMC40NTEgMTAzLjAxOSAyMC42MzI1QzEwMy4xMjMgMjAuODEyOCAxMDMuMTc3IDIxLjAxNzcgMTAzLjE3NSAyMS4yMjU4QzEwMy4xNzYgMjEuNDM3NiAxMDMuMTIzIDIxLjY0NjIgMTAzLjAxOSAyMS44MzA3VjIxLjgzMDdaIiBmaWxsPSIjMEIwQjBDIi8+Cjwvc3ZnPgo=",
+   "followers": 5900,
+   "posts30": 15,
+   "last": "28 dic 2026",
+   "size": "11–50",
+   "footprint": "Ciudad de México; equipo remoto",
+   "grid": [
+    {
+     "date": "2 horas",
+     "type": "Video",
+     "r": 1,
+     "c": 0,
+     "s": 0,
+     "topic": "Ransomware: ranking de países de la región"
+    },
+    {
+     "date": "5 días",
+     "type": "Publicación",
+     "r": 12,
+     "c": 0,
+     "s": 3,
+     "topic": "Saludo de fin de año"
+    },
+    {
+     "date": "6 días",
+     "type": "Video",
+     "r": 10,
+     "c": 0,
+     "s": 2,
+     "topic": "Qué comparte tu equipo con la IA"
+    },
+    {
+     "date": "1 semana",
+     "type": "Publicación",
+     "r": 7,
+     "c": 0,
+     "s": 2,
+     "topic": "Cuatro ataques de diciembre y cómo evitarlos"
+    },
+    {
+     "date": "1 semana",
+     "type": "Publicación",
+     "r": 120,
+     "c": 1,
+     "s": 8,
+     "topic": "¿La IA reemplazará a tu equipo de ciberseguridad?"
+    },
+    {
+     "date": "1 semana",
+     "type": "Publicación",
+     "r": 0,
+     "c": 0,
+     "s": 0,
+     "topic": "Webinar: hoy es el día"
+    },
+    {
+     "date": "1 semana",
+     "type": "Video",
+     "r": 17,
+     "c": 0,
+     "s": 3,
+     "topic": "Webinar: falta un día"
+    },
+    {
+     "date": "1 semana",
+     "type": "Publicación",
+     "r": 8,
+     "c": 0,
+     "s": 2,
+     "topic": "Agentes de IA que siguen órdenes maliciosas"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Publicación",
+     "r": 4,
+     "c": 1,
+     "s": 0,
+     "topic": "Filtraciones, el riesgo más frecuente en México"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Publicación",
+     "r": 3,
+     "c": 1,
+     "s": 0,
+     "topic": "Intentos de ransomware en México"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Publicación",
+     "r": 3,
+     "c": 1,
+     "s": 0,
+     "topic": "Contención automática ante ataques con IA"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Publicación",
+     "r": 2,
+     "c": 0,
+     "s": 1,
+     "topic": "Webinar: agentes de IA"
+    }
+   ],
+   "medianInteractions": 7.0,
+   "avgInteractions": 17.7,
+   "pos": {
+    "promise": "Centro de comando con IA y expertos",
+    "offer": "Seis líneas de servicio + plataforma Apolo",
+    "audience": "Pymes, startups y corporativos",
+    "tone": "Consultivo, basado en datos",
+    "price": "No publicado"
+   },
+   "ig": {
+    "followers": 2162,
+    "posts30": 2,
+    "last": "28 dic 2026",
+    "url": "https://www.instagram.com/delta.protect/",
+    "note": "Adapta los datos y webinars de LinkedIn con un diseño consistente. Es la mayor audiencia del grupo."
+   },
+   "ads": {
+    "count": 1,
+    "country": "México",
+    "themes": [
+     "Contratación",
+     "Pentesting"
+    ],
+    "spec": "FMT → imagen con enlace<br>CTA → Aplicar",
+    "summary": "Oferta de trabajo para un pentester en Ciudad de México, publicada desde el perfil de una persona del equipo.",
+    "alert": "",
+    "library": "https://www.linkedin.com/ad-library/detail/1550856984"
+   },
+   "chile": 0,
+   "isClient": false
+  },
+  {
+   "id": "calut",
+   "name": "Calut",
+   "handle": "calut.io",
+   "url": "https://www.linkedin.com/company/calut-spa/",
+   "logo": "data:image/png;base64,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",
+   "followers": 20,
+   "posts30": 2,
+   "last": "hace 4 días",
+   "size": "2–10",
+   "footprint": "Providencia, Santiago",
+   "grid": [
+    {
+     "date": "4 días",
+     "type": "Publicación",
+     "r": 1,
+     "c": 0,
+     "s": 0,
+     "topic": "Saludo de Navidad"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Publicación",
+     "r": 6,
+     "c": 0,
+     "s": 2,
+     "topic": "Pódcast: Ley 21.719 con Harvey Abogados"
+    },
+    {
+     "date": "1 mes",
+     "type": "Publicación",
+     "r": 0,
+     "c": 0,
+     "s": 0,
+     "topic": "La Ley 21.719 cambió de fecha"
+    },
+    {
+     "date": "1 mes",
+     "type": "Publicación",
+     "r": 1,
+     "c": 0,
+     "s": 0,
+     "topic": "Nueva identidad visual"
+    },
+    {
+     "date": "1 mes",
+     "type": "Publicación",
+     "r": 1,
+     "c": 0,
+     "s": 0,
+     "topic": "Adelanto de un nuevo agente de IA"
+    },
+    {
+     "date": "4 meses",
+     "type": "Publicación",
+     "r": 1,
+     "c": 0,
+     "s": 0,
+     "topic": "Historia del fundador"
+    },
+    {
+     "date": "4 meses",
+     "type": "Publicación",
+     "r": 3,
+     "c": 1,
+     "s": 0,
+     "topic": "Cuando llega la notificación de la ANCI"
+    },
+    {
+     "date": "4 meses",
+     "type": "Publicación",
+     "r": 1,
+     "c": 0,
+     "s": 0,
+     "topic": "1.154 operadores de importancia vital"
+    },
+    {
+     "date": "5 meses",
+     "type": "Publicación",
+     "r": 4,
+     "c": 0,
+     "s": 0,
+     "topic": "Alianza con Emprelatam"
+    },
+    {
+     "date": "8 meses",
+     "type": "Publicación",
+     "r": 1,
+     "c": 0,
+     "s": 0,
+     "topic": "Cupos para primeros clientes"
+    },
+    {
+     "date": "8 meses",
+     "type": "Publicación",
+     "r": 0,
+     "c": 0,
+     "s": 0,
+     "topic": "Costo de no cumplir"
+    },
+    {
+     "date": "8 meses",
+     "type": "Publicación",
+     "r": 1,
+     "c": 0,
+     "s": 1,
+     "topic": "Obligaciones de la Ley 21.663"
+    }
+   ],
+   "medianInteractions": 1.0,
+   "avgInteractions": 2,
+   "pos": {
+    "promise": "Un equipo de ciberseguridad para tu empresa",
+    "offer": "Plataforma GRC con analistas de IA",
+    "audience": "Operadores de importancia vital y regulados",
+    "tone": "Didáctico, normativo",
+    "price": "No publicado"
+   },
+   "ig": {
+    "followers": 103,
+    "posts30": 12,
+    "last": "27 dic 2026",
+    "url": "https://www.instagram.com/calut_io/",
+    "note": "La más activa: clips del pódcast “Calut Responde” y piezas de producto. Renovó su grilla el 27 de diciembre."
+   },
+   "ads": {
+    "count": 0,
+    "country": "—",
+    "themes": [],
+    "spec": "",
+    "summary": "Sin anuncios en la biblioteca de LinkedIn. Depende del contenido, el pódcast y sus checklists descargables.",
+    "alert": "",
+    "library": "https://www.linkedin.com/ad-library/search?accountOwner=Calut"
+   },
+   "chile": 3,
+   "isClient": false
+  },
+  {
+   "id": "strike",
+   "name": "Strike",
+   "handle": "strike.sh",
+   "url": "https://www.linkedin.com/company/strike-sh/",
+   "logo": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUwIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMTUwIDMyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8ZyBjbGlwLXBhdGg9InVybCgjY2xpcDBfMzM3OF8xNjA3MSkiPgo8cGF0aCBkPSJNMjEuMzQ4MSAzMkg2LjU1ODExVjI2LjYzODdIMjEuMzQ4MVYzMlpNMTQ4LjYwNSAzMkgxMzEuNTY5VjI3LjI3NjRIMTQ4LjYwNVYzMlpNNTMuODU3OSA1LjM2MDM1SDQzLjg4MjNWMzEuOTk4SDM4LjU0NzRWNS4zNjAzNUgyOC41ODY0VjBINTMuODU3OVY1LjM2MDM1Wk02Ny4xNjA2IDBDNzYuNTYxMyAwIDgxLjQxNjUgMi4xMTkzIDgxLjQxNjUgOS4yMjQ2MUM4MS40MTY1IDEzLjMyNzYgNzkuNDI5IDE2LjEwOTUgNzUuNDE0NiAxNy40Nzc1TDgyLjc0MzcgMzEuOTk2MUg3Ni40MzAyTDY5LjY3NzIgMTguNDkwMkM2OS4xNDcxIDE4LjUzNTEgNjguNTczOCAxOC41MzUyIDY4LjAwMDUgMTguNTM1Mkg2Mi41NzE4VjMxLjk5OEg1Ni45NjYzVjQuNTAwOThINjIuNTcwOFYwSDY3LjE2MDZaTTkxLjYxMTggMzEuOTk4SDg2LjI1MTVWMC4wMDE5NTMxMkg5MS42MTE4VjMxLjk5OFpNMTAzLjAxNiAzMS45OThIOTcuNDEzNlYxOC41MzcxSDEwMy4wMTZWMzEuOTk4Wk0xMTAuNjgxIDE1LjE0NzVMMTIzLjM5NCAzMS45OThIMTE2Ljc3MkwxMDYuNDg0IDE4LjUzNzFIMTAzLjAxOFYxMy4yODUySDEwNS42MjFMMTE1LjYyNSAwSDEyMi4yOTFMMTEwLjY4MSAxNS4xNDc1Wk0xNDguNjA1IDQuNjc4NzFIMTMxLjU2OVYxMy4yNDAySDE0Ny42NzdWMTcuODc2SDEzMS41NjlWMjcuMjc2NEgxMjUuOTY0VjBIMTQ4LjYwNVY0LjY3ODcxWk0yNi43MDc1IDI2LjYzODdIMjEuMzQ4MVYxOC42ODA3SDI2LjcwNzVWMjYuNjM4N1pNNi41NTgxMSAyMi42MTcyVjI2LjYzNzdIMS4xOTY3OFYyMi42MTcySDYuNTU4MTFaTTIxLjM0ODEgMTguNjc4N0g2LjU1ODExVjEzLjMxOTNIMjEuMzQ4MVYxOC42Nzg3Wk02Mi41NzE4IDE0LjA3NzFINjguMTMzM0M3Mi45NDMzIDE0LjA3NzEgNzUuNjc5MiAxMy4xMDY5IDc1LjY3OTIgOS4yNjc1OEM3NS42NzkyIDUuMDc0MTkgNzIuMzY4MyA0LjUwMDk4IDY3Ljk1NTYgNC41MDA5OEg2Mi41NzE4VjE0LjA3NzFaTTYuNTU4MTEgMTMuMzE5M0gxLjE5ODczVjUuMzYxMzNINi41NTgxMVYxMy4zMTkzWk0xMDMuMDE2IDEzLjI4NTJIOTcuNDEzNlYwSDEwMy4wMTZWMTMuMjg1MlpNMjYuNzA5NSA5LjM4MjgxSDIxLjM0ODFWNS4zNjEzM0gyNi43MDk1VjkuMzgyODFaTTIxLjM0ODEgNS4zNjAzNUg2LjU1ODExVjBIMjEuMzQ4MVY1LjM2MDM1WiIgZmlsbD0iIzBCMEIwQyIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzMzNzhfMTYwNzEiPgo8cmVjdCB3aWR0aD0iMTUwIiBoZWlnaHQ9IjMyIiBmaWxsPSIjMEIwQjBDIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg==",
+   "followers": 14000,
+   "posts30": 16,
+   "last": "hace 4 días",
+   "size": "51–200",
+   "footprint": "Nueva York; opera en Latinoamérica",
+   "grid": [
+    {
+     "date": "4 días",
+     "type": "Encuesta",
+     "r": 2,
+     "c": 0,
+     "s": 0,
+     "topic": "Encuesta: puntos ciegos de seguridad"
+    },
+    {
+     "date": "5 días",
+     "type": "Video",
+     "r": 13,
+     "c": 0,
+     "s": 2,
+     "topic": "Saludo de fin de año"
+    },
+    {
+     "date": "6 días",
+     "type": "Carrusel",
+     "r": 9,
+     "c": 0,
+     "s": 0,
+     "topic": "¿Estás listo para un ataque con ARTEX?"
+    },
+    {
+     "date": "1 semana",
+     "type": "Publicación",
+     "r": 17,
+     "c": 1,
+     "s": 3,
+     "topic": "Investigación: fallas en una app de música con IA"
+    },
+    {
+     "date": "1 semana",
+     "type": "Carrusel",
+     "r": 10,
+     "c": 0,
+     "s": 0,
+     "topic": "Carta de un hacker a Santa"
+    },
+    {
+     "date": "1 semana",
+     "type": "Publicación",
+     "r": 45,
+     "c": 4,
+     "s": 2,
+     "topic": "Cierre de año con la comunidad"
+    },
+    {
+     "date": "1 semana",
+     "type": "Publicación",
+     "r": 22,
+     "c": 2,
+     "s": 3,
+     "topic": "Cuatro meses de bug bounty con IA"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Publicación",
+     "r": 29,
+     "c": 3,
+     "s": 5,
+     "topic": "Investigación: ARTEX a prueba"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Encuesta",
+     "r": 0,
+     "c": 0,
+     "s": 0,
+     "topic": "Trivia: cómo burlaron el MFA"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Publicación",
+     "r": 17,
+     "c": 1,
+     "s": 2,
+     "topic": "Gira con partner en Brasil"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Publicación",
+     "r": 22,
+     "c": 2,
+     "s": 1,
+     "topic": "Investigación: doxing como servicio"
+    },
+    {
+     "date": "2 semanas",
+     "type": "Publicación",
+     "r": 19,
+     "c": 0,
+     "s": 0,
+     "topic": "Diciembre no baja el riesgo"
+    }
+   ],
+   "medianInteractions": 19.5,
+   "avgInteractions": 19.7,
+   "pos": {
+    "promise": "Validación híbrida continua",
+    "offer": "Pentesting continuo con IA y validación humana",
+    "audience": "Grandes organizaciones",
+    "tone": "Técnico, con humor hacker",
+    "price": "No publicado"
+   },
+   "ig": {
+    "followers": 708,
+    "posts30": 5,
+    "last": "23 dic 2026",
+    "url": "https://www.instagram.com/strikesecurity/",
+    "note": "Muestra equipo, eventos y cultura hacker. La identidad visual más reconocible."
+   },
+   "ads": {
+    "count": 0,
+    "country": "—",
+    "themes": [],
+    "spec": "",
+    "summary": "Sin anuncios, según el dato entregado y una búsqueda acotada. Crece con investigación propia, eventos y guías comparativas para buscadores.",
+    "alert": "",
+    "library": "https://www.linkedin.com/ad-library/"
+   },
+   "chile": 1,
+   "isClient": false
+  }
+ ],
+ "panorama": {
+  "claims": [
+   {
+    "id": "hackmetrix",
+    "a": "Certificarse hasta 10 veces más rápido",
+    "b": "3 a 12 meses para una empresa mediana, en sus preguntas frecuentes",
+    "t": "No explica contra qué se compara. Es la promesa más visible y la menos respaldada."
+   },
+   {
+    "id": "delta",
+    "a": "Certificarse en semanas, no en meses",
+    "b": "4 a 6 meses, en prensa de noviembre de 2026",
+    "t": "Además publica 200, 300 y 350 clientes según la página."
+   },
+   {
+    "id": "calut",
+    "a": "5 analistas de IA, en su portada",
+    "b": "14 agentes, en un artículo de su blog",
+    "t": "También ofrece prescindir de consultores, pero el mismo artículo dice que siguen siendo necesarios."
+   },
+   {
+    "id": "strike",
+    "a": "97% de precisión y 6.000 vulnerabilidades críticas",
+    "b": "Publica cómo calcula ambas cifras, sin tamaño de muestra",
+    "t": "La única que muestra método. Es el estándar a superar."
+   }
+  ]
+ },
+ "linkedin": {
+  "conclusions": [
+   {
+    "title": "La comunidad más grande está en silencio",
+    "text": "24 mil seguidores, 1,7 veces los de Strike y 4 veces los de Delta Protect. Su última publicación propia visible es de hace dos meses."
+   },
+   {
+    "title": "Cuando publica, le responden",
+    "text": "Tiene la mediana más alta del grupo: 24 interacciones por post, contra 19,5 de Strike y 7 de Delta Protect. El problema es el ritmo, no el interés."
+   },
+   {
+    "title": "Las personas rinden más que los sellos",
+    "text": "La bienvenida a un líder técnico logró 88 interacciones. Las felicitaciones por certificación se mueven entre 9 y 48, con una plantilla casi idéntica."
+   },
+   {
+    "title": "Strike instaló la voz experta",
+    "text": "Firma investigaciones con nombre y apellido, hace trivias y muestra comunidad. Publicó 16 veces en 30 días."
+   },
+   {
+    "title": "Delta Protect publica mucho y logra poco",
+    "text": "15 publicaciones en 30 días con una mediana de 7. Un solo post sobre IA y empleo sumó 129: sin él, la cuenta casi no conversa."
+   }
+  ],
+  "recommendations": [
+   {
+    "title": "Volver con dos o tres posts por semana",
+    "text": "Partir con el cierre del incidente y seguir con voces del equipo. No esperar una campaña para reaparecer.",
+    "priority": "alta"
+   },
+   {
+    "title": "Poner al CEO y al equipo técnico al frente",
+    "text": "La búsqueda de CISO del CEO, compartida por la marca, llegó a 132 reacciones. Es la señal más clara de qué quiere leer su comunidad.",
+    "priority": "alta"
+   },
+   {
+    "title": "Convertir certificaciones en casos",
+    "text": "Cambiar la plantilla de felicitación por tres datos: plazo real, obstáculo y negocio que se destrabó.",
+    "priority": "alta"
+   },
+   {
+    "title": "Sumar formatos",
+    "text": "Probar un carrusel y un video corto por semana. Hoy sus 12 últimas son imagen, enlace o texto.",
+    "priority": "media"
+   }
+  ]
+ },
+ "instagram": {
+  "conclusions": [
+   {
+    "title": "Dos años sin publicar",
+    "text": "El último post visible de Hackmetrix es del 28 de noviembre de 2024 y habla de su academia, no de lo que hoy vende."
+   },
+   {
+    "title": "Calut usa Instagram como vitrina",
+    "text": "Con 103 seguidores, publica más que todas: 12 piezas o más en diciembre, varias tomadas de su pódcast."
+   },
+   {
+    "title": "Nadie construyó escala aquí",
+    "text": "La cuenta más grande, Delta Protect, tiene 2.162 seguidores. Es un canal de respaldo para las cuatro."
+   }
+  ],
+  "recommendations": [
+   {
+    "title": "Decidir: ordenar o cerrar",
+    "text": "Dejar un perfil mínimo con 6 a 9 piezas vigentes y enlace al sitio, o retirarlo. El abandono resta en una marca de confianza.",
+    "priority": "media"
+   },
+   {
+    "title": "Reutilizar, no producir aparte",
+    "text": "Adaptar los videos del equipo hechos para LinkedIn. No merece presupuesto propio.",
+    "priority": "media"
+   }
+  ]
+ },
+ "metaAds": {
+  "conclusions": [
+   {
+    "title": "Nadie está pautando para vender en Chile",
+    "text": "Entre las cuatro marcas aparecen dos anuncios en LinkedIn. Ninguno vende a clientes finales ni apunta a Chile."
+   },
+   {
+    "title": "Hackmetrix invierte en canal, no en demanda",
+    "text": "Su único anuncio recluta partners mexicanos. Tiene sentido comercial, pero deja sola la conversación chilena."
+   },
+   {
+    "title": "El de Delta Protect es una vacante",
+    "text": "Promueve la búsqueda de un pentester. No compite por clientes."
+   },
+   {
+    "title": "Meta no es campo de batalla",
+    "text": "No se encontraron anuncios propios de Hackmetrix ni de Delta Protect al buscar sus nombres."
+   }
+  ],
+  "recommendations": [
+   {
+    "title": "No pautar todavía en Chile",
+    "text": "Primero cerrar el incidente y tener una página de confianza. Antes de eso, la pauta lleva visitas a la duda.",
+    "priority": "alta"
+   },
+   {
+    "title": "Entrar luego con un diagnóstico gratuito",
+    "text": "LinkedIn, segmentado a fintech, SaaS y proveedores de operadores de importancia vital.",
+    "priority": "alta"
+   },
+   {
+    "title": "Agregar formulario al anuncio de partners",
+    "text": "Reemplazar el correo por un formulario de LinkedIn para medir costo por interesado.",
+    "priority": "media"
+   },
+   {
+    "title": "Revisar Google Ads",
+    "text": "Es donde se busca “certificación ISO 27001 Chile”. Falta saber quién compra esos términos.",
+    "priority": "media"
+   }
+  ],
+  "territories": {
+   "labels": [
+    "ISO 27001",
+    "Ley 21.719",
+    "Ley 21.663",
+    "Ethical hacking",
+    "IA",
+    "SOC 24/7",
+    "Investig. propia",
+    "Casos clientes"
+   ],
+   "values": {
+    "hackmetrix": [
+     1,
+     0.5,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1
+    ],
+    "delta": [
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1
+    ],
+    "calut": [
+     1,
+     1,
+     1,
+     0.5,
+     1,
+     0,
+     0,
+     0
+    ],
+    "strike": [
+     0.5,
+     0,
+     0.5,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "notes": {
+    "hackmetrix": {
+     "1": "En portada y blog; un artículo tiene la fecha antigua"
+    },
+    "calut": {
+     "3": "Versión básica incluida"
+    },
+    "strike": {
+     "0": "Informes de apoyo, no certifica",
+     "2": "Solo en su guía de Chile"
+    }
+   }
+  }
+ },
+ "confianza": {
+  "desc": "En octubre, Hackmetrix informó un acceso no autorizado a su infraestructura. Para una marca que vende seguridad, esto pesa más que cualquier métrica de redes.",
+  "timeline": [
+   {
+    "d": "1–2 jun 2026",
+    "t": "Acceso no autorizado",
+    "x": "Un tercero usa credenciales privilegiadas de AWS y extrae secretos técnicos.",
+    "hot": true
+   },
+   {
+    "d": "11 oct 2026",
+    "t": "Divulgación en internet",
+    "x": "Se publica parte del contenido de repositorios de GitHub.",
+    "hot": true
+   },
+   {
+    "d": "16 oct 2026",
+    "t": "Comunicado de avances",
+    "x": "La empresa explica lo ocurrido y separa lo confirmado de lo pendiente."
+   },
+   {
+    "d": "Nov 2026",
+    "t": "Clientes siguen preguntando",
+    "x": "Su boletín reconoce consultas sobre si nuevos ataques se relacionan con el incidente."
+   },
+   {
+    "d": "28 dic 2026",
+    "t": "Sin cierre encontrado",
+    "x": "No se halló una actualización posterior al comunicado de octubre.",
+    "hot": true
+   }
+  ],
+  "regulation": [
+   {
+    "d": "Vigente",
+    "t": "Ley 21.663 · alerta en 3 horas",
+    "x": "Plazo para el primer aviso de un incidente significativo a la ANCI."
+   },
+   {
+    "d": "19 nov 2026",
+    "t": "Primer estándar de la ANCI en consulta",
+    "x": "Su versión final puede redefinir qué se le pide a cada empresa."
+   },
+   {
+    "d": "23 nov 2026",
+    "t": "Se posterga la Ley 21.719",
+    "x": "La ley de datos personales ya no parte el 1 de diciembre de 2026.",
+    "hot": true
+   },
+   {
+    "d": "3 jul 2027",
+    "t": "Inicio de finanzas abiertas",
+    "x": "Fecha que la CMF mantiene en su consulta de diciembre."
+   },
+   {
+    "d": "15 oct 2027",
+    "t": "Entra en vigencia la Ley 21.719",
+    "x": "La fecha que hoy corresponde comunicar."
+   }
+  ],
+  "confirmed": [
+   "Se usaron tokens de GitHub para descargar repositorios de algunas organizaciones",
+   "No hay evidencia de una vulnerabilidad explotada en la plataforma, según la empresa",
+   "La empresa descarta evidencia de compromiso en otros diez módulos y en Ethical Hacking"
+  ],
+  "open": [
+   "Cómo llegaron las credenciales al tercero",
+   "Si hubo actividad posterior con otras credenciales",
+   "El alcance de los comandos ejecutados en servidores"
+  ],
+  "done": [
+   "Rotación de credenciales y eliminación de más de 1.200 secretos",
+   "Investigación forense con un tercero especializado",
+   "Reporte a la ANCI y acciones judiciales"
+  ],
+  "conclusions": [
+   {
+    "title": "El comunicado fue bueno; el silencio, no",
+    "text": "El texto de octubre es claro y técnico. Después no apareció otra publicación propia en LinkedIn, y la última impresión quedó ahí."
+   },
+   {
+    "title": "Los rivales no lo están usando",
+    "text": "En lo revisado, ninguno menciona el incidente. Hay espacio para que Hackmetrix cuente el cierre con sus propias palabras."
+   },
+   {
+    "title": "Una fecha antigua también resta confianza",
+    "text": "Un artículo de Hackmetrix y la landing de Calut siguen diciendo que la ley de datos parte el 1 de diciembre de 2026."
+   },
+   {
+    "title": "ISO 27001 no aparece nombrada en la ley",
+    "text": "En los artículos revisados de la Ley 21.663 no se menciona. Decir “ayuda a cumplir” es defendible; “la ley la exige”, no."
+   }
+  ],
+  "recommendations": [
+   {
+    "title": "Publicar el cierre, o un avance con fecha",
+    "text": "Qué se resolvió, qué falta y qué cambió. Validado por legal y por el equipo forense.",
+    "priority": "alta"
+   },
+   {
+    "title": "Abrir una página de confianza permanente",
+    "text": "Certificaciones, prácticas, historial del incidente y contacto directo de seguridad.",
+    "priority": "alta"
+   },
+   {
+    "title": "Preparar a ventas",
+    "text": "Una respuesta de un minuto y otra de una página para el cliente que pregunta.",
+    "priority": "alta"
+   },
+   {
+    "title": "Corregir la fecha de la Ley 21.719",
+    "text": "Revisar los 11 artículos de agosto y la portada.",
+    "priority": "alta"
+   }
+  ]
+ },
+ "strategicOpportunities": {
+  "title": "Oportunidades en Chile",
+  "subtitle": "Caminos de comunicación que la categoría no está aprovechando",
+  "industryStats": [
+   {
+    "value": "1.154",
+    "label": "instituciones calificadas como operadores de importancia vital",
+    "source": "ANCI, vía LinkedIn",
+    "u": "https://www.linkedin.com/company/calut-spa/posts/?feedView=all"
+   },
+   {
+    "value": "72%",
+    "label": "de 127 organizaciones dice no estar lista para la ley de datos",
+    "source": "LemonTech y ACEC · muestra chica",
+    "u": "https://www.itsitio.com/ch/seguridad/ley-de-proteccion-de-datos-se-posterga-a-octubre-de-2027-pero-el-72-de-las-empresas-no-esta-preparada/"
+   },
+   {
+    "value": "41%",
+    "label": "no tiene protocolo para reportar brechas, en la misma encuesta",
+    "source": "LemonTech y ACEC",
+    "u": "https://www.itsitio.com/ch/seguridad/ley-de-proteccion-de-datos-se-posterga-a-octubre-de-2027-pero-el-72-de-las-empresas-no-esta-preparada/"
+   },
+   {
+    "value": "3 h",
+    "label": "para la primera alerta de un incidente significativo",
+    "source": "Ley 21.663",
+    "u": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/04/08/43820/01/2475674.pdf"
+   },
+   {
+    "value": "15·10·27",
+    "label": "nueva entrada en vigencia de la ley de datos personales",
+    "source": "Diario Oficial",
+    "u": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf"
+   }
+  ],
+  "opportunities": [
+   {
+    "title": "Evidencia antes que velocidad",
+    "description": "Todas prometen rapidez o IA y casi nadie muestra método. La primera que publique números con respaldo cambia la conversación.",
+    "hook": "“Así se certificó”: tres clientes chilenos con plazo, horas de equipo y resultado.",
+    "platforms": [
+     "LinkedIn",
+     "Sitio"
+    ]
+   },
+   {
+    "title": "Contar el incidente como aprendizaje",
+    "description": "Una empresa de seguridad que explica qué cambió puede ser más creíble que una que nunca habló. Requiere cierre técnico y visto bueno legal.",
+    "hook": "Sesión con clientes: “Lo que cambiamos después de junio”.",
+    "platforms": [
+     "LinkedIn",
+     "Evento"
+    ]
+   },
+   {
+    "title": "La voz clara de la ley chilena",
+    "description": "Calut domina el tema con 20 seguidores en LinkedIn. Hackmetrix tiene la audiencia para apropiárselo.",
+    "hook": "“¿La ley te obliga?”: respuestas de un minuto, sin exagerar.",
+    "platforms": [
+     "LinkedIn",
+     "Blog"
+    ]
+   },
+   {
+    "title": "El proveedor del operador vital",
+    "description": "1.154 instituciones reguladas empujarán exigencias a sus proveedores, que suelen ser el cliente ideal de Hackmetrix.",
+    "hook": "Diagnóstico gratuito: “¿Tu cliente es un operador de importancia vital?”.",
+    "platforms": [
+     "LinkedIn Ads",
+     "Sitio"
+    ]
+   },
+   {
+    "title": "Fintech rumbo a julio de 2027",
+    "description": "Finanzas abiertas mantiene su fecha. Hackmetrix ya tiene clientes y alianzas en el rubro.",
+    "hook": "Calendario de preparación mes a mes con FinteChile.",
+    "platforms": [
+     "LinkedIn",
+     "Evento"
+    ]
+   },
+   {
+    "title": "Hackers con nombre y apellido",
+    "description": "Strike es la única con investigación propia. Hackmetrix sumó a un líder técnico que su comunidad celebró.",
+    "hook": "Una investigación mensual firmada por el equipo de Offensive Security.",
+    "platforms": [
+     "LinkedIn",
+     "Blog"
+    ]
+   }
+  ]
+ },
+ "diagnosticBrand": {
+  "scoreRows": [
+   {
+    "dim": "Alcance en LinkedIn",
+    "weight": 15,
+    "pts": 15,
+    "note": "24 mil seguidores, la líder"
+   },
+   {
+    "dim": "Ritmo en LinkedIn",
+    "weight": 15,
+    "pts": 0,
+    "note": "0 posts en 30 días; Strike, 16"
+   },
+   {
+    "dim": "Respuesta en LinkedIn",
+    "weight": 15,
+    "pts": 15,
+    "note": "24 interacciones por post, la mediana más alta"
+   },
+   {
+    "dim": "Confianza y reputación",
+    "weight": 15,
+    "pts": 5,
+    "note": "Comunicado claro, incidente sin cierre visible"
+   },
+   {
+    "dim": "Mensaje para Chile",
+    "weight": 15,
+    "pts": 8,
+    "note": "21.719 con un artículo desactualizado; 21.663 no apareció"
+   },
+   {
+    "dim": "Prueba y casos",
+    "weight": 10,
+    "pts": 7,
+    "note": "Clientes chilenos y testimonios, sin cifras"
+   },
+   {
+    "dim": "Anuncios",
+    "weight": 10,
+    "pts": 2,
+    "note": "Uno, para partners en México"
+   },
+   {
+    "dim": "Instagram",
+    "weight": 5,
+    "pts": 0,
+    "note": "197 seguidores, sin publicar desde 2024"
+   }
+  ],
+  "gaps": [
+   {
+    "dimension": "Seguidores LinkedIn",
+    "values": {
+     "hackmetrix": "24K",
+     "delta": "5,9K",
+     "calut": "20",
+     "strike": "14K"
+    },
+    "gapText": "Ventaja construida en años. Es el activo que conviene reactivar primero.",
+    "severity": "baja"
+   },
+   {
+    "dimension": "Posts LinkedIn 30 días",
+    "values": {
+     "hackmetrix": "0",
+     "delta": "15",
+     "calut": "2",
+     "strike": "16"
+    },
+    "gapText": "La brecha más urgente y la más barata de cerrar.",
+    "severity": "alta"
+   },
+   {
+    "dimension": "Interacciones por post",
+    "values": {
+     "hackmetrix": "24",
+     "delta": "7",
+     "calut": "1",
+     "strike": "19,5"
+    },
+    "gapText": "Lidera por poco sobre Strike, que además publica todas las semanas.",
+    "severity": "baja"
+   },
+   {
+    "dimension": "Leyes chilenas",
+    "values": {
+     "hackmetrix": "1 de 2",
+     "delta": "0 de 2",
+     "calut": "2 de 2",
+     "strike": "1 de 2"
+    },
+    "gapText": "Calut tiene el contenido; Hackmetrix, la audiencia. Falta una página para la Ley 21.663.",
+    "severity": "alta"
+   },
+   {
+    "dimension": "Prueba chilena",
+    "values": {
+     "hackmetrix": "Varios logos",
+     "delta": "No identificada",
+     "calut": "No visible",
+     "strike": "1 logo"
+    },
+    "gapText": "Su mejor argumento frente a los tres. Hoy lo usa como felicitación y no como caso.",
+    "severity": "media"
+   },
+   {
+    "dimension": "Respaldo de cifras",
+    "values": {
+     "hackmetrix": "No visible",
+     "delta": "No visible",
+     "calut": "No visible",
+     "strike": "Parcial"
+    },
+    "gapText": "Strike publica su metodología. Igualarla exige reemplazar “10 veces más rápido”.",
+    "severity": "alta"
+   }
+  ],
+  "verdict": {
+   "label": "Gran comunidad, marca en silencio",
+   "description": "Hackmetrix tiene el mejor punto de partida: más audiencia, más respuesta y clientes chilenos. Lo pone en riesgo una combinación de incidente sin cierre visible y dos meses sin publicar en LinkedIn. El salto está en recuperar confianza y volver a hablar, antes de invertir en pauta.",
+   "strengths": [
+    "La mayor comunidad de LinkedIn del grupo",
+    "La mediana de interacciones más alta",
+    "Clientes chilenos reconocibles",
+    "Une plataforma y ethical hacking",
+    "Alianzas con AWS y FinteChile"
+   ],
+   "weaknesses": [
+    "Incidente propio sin cierre visible",
+    "Sin publicaciones en LinkedIn hace dos meses",
+    "Promesa “10 veces más rápido” sin respaldo",
+    "Contenido legal con fecha antigua",
+    "Instagram detenido desde 2024"
+   ],
+   "priority": [
+    "Publicar el cierre del incidente",
+    "Corregir la fecha de la Ley 21.719",
+    "Volver a LinkedIn con voces del equipo",
+    "Producir tres casos chilenos con cifras",
+    "Pautar un diagnóstico gratuito en Chile"
+   ],
+   "scoreValue": 52
+  }
+ },
+ "sources": [
+  {
+   "t": "LinkedIn: Hackmetrix",
+   "u": "https://www.linkedin.com/company/hackmetrix/posts/?feedView=all"
+  },
+  {
+   "t": "LinkedIn: Delta Protect",
+   "u": "https://www.linkedin.com/company/delta-protect/posts/?feedView=all"
+  },
+  {
+   "t": "LinkedIn: Calut",
+   "u": "https://www.linkedin.com/company/calut-spa/posts/?feedView=all"
+  },
+  {
+   "t": "LinkedIn: Strike",
+   "u": "https://www.linkedin.com/company/strike-sh/posts/?feedView=all"
+  },
+  {
+   "t": "Instagram: Hackmetrix",
+   "u": "https://www.instagram.com/hackmetrix/"
+  },
+  {
+   "t": "Instagram: Delta Protect",
+   "u": "https://www.instagram.com/delta.protect/"
+  },
+  {
+   "t": "Instagram: Calut",
+   "u": "https://www.instagram.com/calut_io/"
+  },
+  {
+   "t": "Instagram: Strike",
+   "u": "https://www.instagram.com/strikesecurity/"
+  },
+  {
+   "t": "Hackmetrix: comunicado del incidente, 16 de octubre de 2026",
+   "u": "https://blog.hackmetrix.com/actualizacion-incidente-seguridad-hackmetrix/"
+  },
+  {
+   "t": "Hackmetrix: boletín de noviembre de 2026",
+   "u": "https://hacknews.hackmetrix.com/p/azure-chile-y-puerto-de-santos-ponen-la-recuperacion-en-primer-plano-1"
+  },
+  {
+   "t": "Hackmetrix: sitio de Chile",
+   "u": "https://www.hackmetrix.com/cl/"
+  },
+  {
+   "t": "Hackmetrix: página ISO 27001",
+   "u": "https://www.hackmetrix.com/cl/iso-27001/"
+  },
+  {
+   "t": "Hackmetrix: artículo sobre la Ley 21.719",
+   "u": "https://blog.hackmetrix.com/ley-21-719-que-cambia-respecto-de-la-ley-19-628/"
+  },
+  {
+   "t": "Hackmetrix en AWS Marketplace",
+   "u": "https://aws.amazon.com/marketplace/pp/prodview-fbkhn46db2nvg"
+  },
+  {
+   "t": "Delta Protect: sitio",
+   "u": "https://www.deltaprotect.com/"
+  },
+  {
+   "t": "Delta Protect en Ecosistema Startup, noviembre de 2026",
+   "u": "https://ecosistemastartup.com/delta-protect-iso-27001-en-6-meses-para-vender-mas/"
+  },
+  {
+   "t": "Calut: sitio",
+   "u": "https://calut.io/"
+  },
+  {
+   "t": "Calut: página de la Ley 21.719",
+   "u": "https://calut.io/ley21719"
+  },
+  {
+   "t": "Calut: artículo “SGSI sin consultores”",
+   "u": "https://calut.io/blog/sgsi-sin-consultores"
+  },
+  {
+   "t": "Strike: sitio",
+   "u": "https://strike.sh/es"
+  },
+  {
+   "t": "Strike: metodología",
+   "u": "https://strike.sh/es/learn/methodology"
+  },
+  {
+   "t": "Strike: guía de Chile",
+   "u": "https://strike.sh/learn/cybersecurity-companies-chile"
+  },
+  {
+   "t": "Ley 21.663, Diario Oficial",
+   "u": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/04/08/43820/01/2475674.pdf"
+  },
+  {
+   "t": "Postergación de la Ley 21.719, Diario Oficial",
+   "u": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf"
+  },
+  {
+   "t": "ANCI: consulta del primer estándar, Diario Oficial",
+   "u": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/19/44603/01/2901817.pdf"
+  },
+  {
+   "t": "CMF: finanzas abiertas",
+   "u": "https://www.cmfchile.cl/portal/prensa/615/w3-article-115800.html"
+  },
+  {
+   "t": "Encuesta LemonTech y ACEC, en ITSitio",
+   "u": "https://www.itsitio.com/ch/seguridad/ley-de-proteccion-de-datos-se-posterga-a-octubre-de-2027-pero-el-72-de-las-empresas-no-esta-preparada/"
+  },
+  {
+   "t": "Biblioteca de anuncios de LinkedIn",
+   "u": "https://www.linkedin.com/ad-library/"
+  },
+  {
+   "t": "Biblioteca de anuncios de Meta",
+   "u": "https://www.facebook.com/ads/library/"
+  }
+ ]
+}
